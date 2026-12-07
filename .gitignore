@@ -1,0 +1,8 @@
+.env
+lawgic.db
+uploads/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
