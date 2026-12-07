@@ -93,7 +93,7 @@ uploads/           Uploaded contract files. Created on first run. Not committed.
 
 ## Credits
 
-Built by **Mahmoud Omran**, for the Huawei ICT Competition.
+Created by **Mahmoud Omran**, with **Mohamed Medhat** and **Yousef Shahin**, and legal engineer **Abdelrahman Saeed**. Built for the Huawei ICT Competition.
 
 ## Not legal advice
 
