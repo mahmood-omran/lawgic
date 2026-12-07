@@ -2,7 +2,7 @@
 
 Upload a legal contract, check what the AI extracted, and turn the deal terms into a Solidity escrow contract you can simulate before anything is deployed.
 
-![Lawgic overview dashboard](docs/overview.png)
+![Lawgic overview dashboard](overview.png)
 
 ## What it does
 
@@ -54,7 +54,7 @@ uvicorn main:app --reload
 
 Then open <http://127.0.0.1:8000>. The root redirects to `/app`, which serves `lawgic.html`, so `lawgic.html` must stay in the same folder as `main.py`. Interactive API docs are at `/docs`.
 
-Screenshots of the sign-in screen and the dashboard are in [`docs/`](docs/).
+Screenshots of the sign-in screen and the dashboard are [`sign-in.png`](sign-in.png) and [`overview.png`](overview.png).
 
 ## Configuration
 
@@ -86,7 +86,8 @@ lawgic.html        Single-file React frontend (sign-in, dashboard, Smart Contrac
                    Studio, Lawyer Sandbox, Library, Analytics).
 requirements.txt   Python dependencies.
 .env.example       Every supported environment variable.
-docs/              Screenshots.
+overview.png       Dashboard screenshot used at the top of this README.
+sign-in.png        Sign-in screen screenshot.
 lawgic.db          Created on first run. Not committed.
 uploads/           Uploaded contract files. Created on first run. Not committed.
 ```
